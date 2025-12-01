@@ -1,0 +1,4 @@
+
+User admin failed login 5 times from IP 203.0.113.45
+Admin bucket "company-data" is publicly accessible
+Password for admin1 is "12345"
